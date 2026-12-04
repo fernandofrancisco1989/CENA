@@ -1,6 +1,10 @@
 # CENA: submission text
 
-This is prepared text, not a record that a submission has been sent. Attach the actual public repository, application and demonstration-video URLs in the submission form.
+This is prepared text, not a record that a submission has been sent.
+
+- Application: https://fernandofrancisco1989.github.io/CENA/
+- Public repository: https://github.com/fernandofrancisco1989/CENA
+- Add the actual demonstration-video URL to the submission form after checking its playback and access.
 
 ## Project name
 
@@ -40,7 +44,9 @@ The difficult work was preserving intent: keeping a loop after transformation, r
 
 The final video repair separates downloading a rendered file from embedding it in the project, makes the completion state truthful, and allows one smaller retry for an oversized new clip.
 
-An independent execution on the assembled public distribution passed all 775 Node tests and detected all 20 Inspector counterproofs, matching Kiro's reported results for the source cut. `TESTING.md` links the new outputs and scope. These checks do not replace physical use or listening.
+The photo finish preserves the selected editing tool, so changing a Color setting does not send the artist back to Light.
+
+Independent runs on both the video-repair distribution and the later photo-tool finish passed all 775 Node tests and detected all 20 Inspector counterproofs. The final package run completed at 20:24 Europe/Lisbon on 4 December 2026. `TESTING.md` links the separate outputs and scope. These checks do not replace physical use or listening.
 
 ## What we learned
 
@@ -56,6 +62,6 @@ HTML, CSS, vanilla JavaScript, Canvas, Web Audio, MediaRecorder, Node.js tests, 
 
 ## Release and submission materials
 
-The code is released under the MIT License. This public distribution is based on source revision `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`; the private development history is not required to run it.
+The code is released under the MIT License. The current distribution source is `ce8e619230fb2945406034516b82848350f61bc5`, a small photo-tool finish over `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`. The initial public publication used the earlier cut; source validation and deployment observations are recorded separately. The private development history is not required to run it.
 
 Supply a working application URL and a demonstration video shorter than three minutes. The official competition requirements are at https://kiroween.devpost.com/rules. Preparing these materials does not itself submit the project.

@@ -12074,6 +12074,7 @@ function syncClipEditor(){
   var bPrompt=clipIconButton(outs,'prompt','Prompt','Interpret as a video prompt: an editable text brief, nothing is sent',function(){promptFromClip(a,src,bPrompt);},'clip-icon-btn','clip-prompt-brief');
   body.appendChild(outs);
 }
+var clipPhotoTool='Light';
 function buildPhotoClipEditor(body,a,src,locked){
   var epoch=clipUiEpoch,ref=src.ref,adjust=clipAdjustments(ref),fx=ref.fx,original=false;
   var preview=clipEl('div','clip-preview'),cv=clipCanvas(900,600);cv.id='clip-photo-preview';preview.appendChild(cv);body.appendChild(preview);
@@ -12085,7 +12086,7 @@ function buildPhotoClipEditor(body,a,src,locked){
   body.appendChild(actions);
   var strip=clipEl('div','clip-toolstrip');strip.setAttribute('role','toolbar');strip.setAttribute('aria-label','Photo tools');
   var wrap=clipEl('div','photo-primary clip-tool-panels'),panels={},toolBtns={};
-  function openTool(n){Object.keys(panels).forEach(function(k){panels[k].hidden=k!==n;toolBtns[k].setAttribute('aria-pressed',String(k===n));});}
+  function openTool(n){clipPhotoTool=n;Object.keys(panels).forEach(function(k){panels[k].hidden=k!==n;toolBtns[k].setAttribute('aria-pressed',String(k===n));});}
   [['Light','light'],['Color','color'],['Crop','crop'],['Filters','filters'],['Placement','placement']].forEach(function(t){
     var pn=clipEl('div','clip-tool-panel clip-adjust-grid');pn.setAttribute('data-tool',t[0]);panels[t[0]]=pn;wrap.appendChild(pn);
     toolBtns[t[0]]=clipIconButton(strip,t[1],t[0],t[0]+' tools',function(){openTool(t[0]);},'clip-icon-btn clip-tool');
@@ -12105,7 +12106,7 @@ function buildPhotoClipEditor(body,a,src,locked){
   buildLookControls(a,a.defId!==null?theatreFindDef(State.theatre,a.defId):null,function(key,label,ctrl){if(key!=='look-filter')more.appendChild(inspField(label,ctrl));},null);
   var timing=placementGrid;
   clipRange(timing,'Duration on stage','clip-photo-duration',THEATRE_MIN_DUR,Clock.getTotalDuration()-a.t0,.05,a.dur,function(v){return v.toFixed(2)+' s';},null,function(v){qeEdit(a.id,{dur:v},'Photo duration');},locked);
-  body.appendChild(strip);body.appendChild(wrap);openTool('Light');
+  body.appendChild(strip);body.appendChild(wrap);openTool(panels[clipPhotoTool]?clipPhotoTool:'Light');
   body.appendChild(clipEl('p','clip-status','Non-destructive. The original stays.'));
   img.onload=function(){if(epoch!==clipUiEpoch)return;render();presetDraw.forEach(function(p){fitClipPicture(p.canvas,adjustedPhotoCanvas(img,p.adjust,true),null);});};
   img.onerror=function(){if(epoch===clipUiEpoch)clipStatus('This image could not be decoded.');};img.src=src.uri;clipPreviewCleanup=function(){releaseClipElement(img);};

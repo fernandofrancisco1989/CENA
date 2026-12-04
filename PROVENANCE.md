@@ -4,7 +4,9 @@
 
 This repository publishes the CENA Web distribution selected by Fernando Francisco on 4 December 2026. Its application source is pinned to:
 
-`21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`
+`ce8e619230fb2945406034516b82848350f61bc5`
+
+This adds Kiro's photo-tool memory finish to its direct parent `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`, the video-repair cut. The initial public publication, `fdc189c44aa7c025f64a91919c0224b31d814f79`, used that earlier cut. Source selection, package verification and live deployment are separate observations.
 
 This is a snapshot, not an export of the development repository or its history. Development commit identifiers below provide attribution context; they are not public links or prerequisites for using this release.
 
@@ -15,7 +17,7 @@ The release packaging record identifies application hashes and any distribution 
 | Contributor | Contribution and basis |
 | --- | --- |
 | **Fernando Francisco** | Artistic direction, briefs, selection of the CENA identity and release, hands-on feedback, and human decisions about publication and licensing. |
-| **Kiro** | Principal development and integration of the instrument, timeline, takes, The Seam, Inspector, creative tools, reliability repairs, tests, CENA identity and Web edition. The final video repair is `316c421`; its browser evidence is `21ac849`. See [KIRO_USAGE.md](KIRO_USAGE.md). |
+| **Kiro** | Principal development and integration of the instrument, timeline, takes, The Seam, Inspector, creative tools, reliability repairs, tests, CENA identity and Web edition. The video repair is `316c421`, with browser evidence at `21ac849`; the photo-tool memory finish is `ce8e619`. See [KIRO_USAGE.md](KIRO_USAGE.md). |
 | **Codex** | Audio-context readiness follow-up (`11b113e`) and the five-workshop implementation (`04c2e13`), identified in their source commit descriptions. |
 | **Antigravity** | Centrifuge audiovisual preview, hold-to-anchor, Living Seed v0 and repairs (`6193da1`, `85cfe04`, `9645a15`); TRUST repairs (`d859265`, `fab82b0`); verification programs (`1125ddc`). |
 | **Riana/Codex and Sindicato review work** | Counterproofs and coordination that challenged lost gestures, source-window preservation, late callbacks, lineage, loops and portable dependencies. These reviews do not imply that different providers shared one automatic agent session. |

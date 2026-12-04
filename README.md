@@ -6,6 +6,8 @@ CENA is an audiovisual instrument for composing with text, drawing, photography,
 
 ## Try it
 
+**[Open CENA](https://fernandofrancisco1989.github.io/CENA/)** · [Public repository](https://github.com/fernandofrancisco1989/CENA)
+
 Download this distribution and open `index.html` in a desktop browser. There is no build step or package installation.
 
 1. Click **Start Instrument** to enable sound.
@@ -37,7 +39,7 @@ Individual video derivatives are silent. Downloading a derivative is separate fr
 
 Kiro led development and the final creative and technical integration under Fernando Francisco's artistic direction. Codex, Antigravity and independent reviewers also contributed. Read [KIRO_USAGE.md](KIRO_USAGE.md) and [PROVENANCE.md](PROVENANCE.md).
 
-This is a distribution snapshot based on source revision `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`. The development history is not included. Validation results and limits are in [TESTING.md](TESTING.md).
+This distribution snapshot uses source revision `ce8e619230fb2945406034516b82848350f61bc5`, which adds photo-tool memory to the video-repair base `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`. The development history is not included. Validation results, deployment observations and limits are in [TESTING.md](TESTING.md).
 
 The final release is not certified across all iPad or Safari versions. Browser recording formats vary. Exported HTML players do not replay Seam performances. Imported media remain subject to their own rights.
 

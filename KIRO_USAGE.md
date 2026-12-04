@@ -15,6 +15,7 @@ CENA was developed through successive Kiro coding, integration and review rounds
 | Final edition | CENA identity, welcome choices, English labels and Web distribution layout | `b9cb807`, `dc3bee8`, `524cc52`, `6590a87` |
 | Video repair | Truthful completion status, download separate from embedding, one bounded smaller retry | `316c421` |
 | Browser evidence | Measured the video retry with a synthetic source in headless Chromium | `21ac849` |
+| Photo finish | Keeps the selected photo tool active when an edit rebuilds the editor; Color no longer falls back to Light | `ce8e619` |
 
 These are identifiers from the development history, not commits in this distribution repository. The public code, tests and validation record can be inspected without access to that history. See [PROVENANCE.md](PROVENANCE.md) for other contributors.
 
@@ -34,4 +35,4 @@ No claim is made for hooks, skills, custom agent configurations or hidden automa
 
 ## Final source cut
 
-Application source: `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`, 4 December 2026. Kiro reported 775 passing Node tests and 20 detected Inspector counterproofs for the final repair. Distribution execution is recorded separately in [TESTING.md](TESTING.md).
+Application source: `ce8e619230fb2945406034516b82848350f61bc5`, directly descended from the video-repair cut `21ac849dc37a6b86d98ecbac0efc577f5ea56fb3`, 4 December 2026. Kiro reported 775 passing Node tests and 20 detected Inspector counterproofs for the video repair. Kiro's photo-finish record reports a before/after check in headless Chromium at 1180×820 and 820×1180: Color stayed selected after changing saturation. This is emulation, not a physical iPad test. Independent distribution executions are recorded separately in [TESTING.md](TESTING.md).

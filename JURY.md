@@ -1,6 +1,8 @@
 # Try CENA
 
-Open the hosted application URL supplied with the submission, or download this distribution and open `index.html` in a desktop browser. No build or package installation is needed.
+**[Open CENA](https://fernandofrancisco1989.github.io/CENA/)** · [Public repository](https://github.com/fernandofrancisco1989/CENA)
+
+You can also download this distribution and open `index.html` in a desktop browser. No build or package installation is needed.
 
 ## A short visit
 

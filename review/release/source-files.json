@@ -1,6 +1,7 @@
 {
-  "sourceRevision": "21ac849dc37a6b86d98ecbac0efc577f5ea56fb3",
-  "scope": "Recovered source files only; newly authored public documentation and this receipt are separate.",
+  "sourceRevision": "ce8e619230fb2945406034516b82848350f61bc5",
+  "baseSourceRevision": "21ac849dc37a6b86d98ecbac0efc577f5ea56fb3",
+  "scope": "Recovered source files only. The only application change from the base is the verified photo-tool memory correction in index.html. Newly authored public documentation and release receipts are separate.",
   "files": [
     {
       "path": ".kiro/specs/cena/ADDENDUM.md",
@@ -60,10 +61,10 @@
     },
     {
       "path": "index.html",
-      "sourceBlob": "2b25d8ea2011a5fe4489d84bdf8b34baca509714",
-      "actualBlob": "2b25d8ea2011a5fe4489d84bdf8b34baca509714",
-      "sha256": "db244e49fbdb050ed9412635c3ef9ae6cbbbe2ce6dcaf88316c3984ec70e89d0",
-      "bytes": 858765,
+      "sourceBlob": "5421d3adb5c000ab98e5301e1101e80c0442e490",
+      "actualBlob": "5421d3adb5c000ab98e5301e1101e80c0442e490",
+      "sha256": "2b4886ae374f8c9db9a8d567bff120891d610f7507af45262be2b4fbd344c04b",
+      "bytes": 858844,
       "editorialAdaptation": false
     },
     {
