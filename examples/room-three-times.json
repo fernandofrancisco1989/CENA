@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "bpm": 90,
+  "sceneText": "WIDE | 6 | The room has a paper star in it.\nMEDIUM | 6 | The star crosses the room and the note follows it.\nCLOSE | 6 | The room has had the star three times.",
+  "shots": [
+    {
+      "index": 0,
+      "type": "WIDE",
+      "duration": 6,
+      "text": "The room has a paper star in it.",
+      "start": 0
+    },
+    {
+      "index": 1,
+      "type": "MEDIUM",
+      "duration": 6,
+      "text": "The star crosses the room and the note follows it.",
+      "start": 6
+    },
+    {
+      "index": 2,
+      "type": "CLOSE",
+      "duration": 6,
+      "text": "The room has had the star three times.",
+      "start": 12
+    }
+  ],
+  "keyframes": {
+    "v1": [
+      {
+        "t": 0,
+        "x": 0.5,
+        "y": 0.5,
+        "scale": 1
+      },
+      {
+        "t": 18,
+        "x": 0.5,
+        "y": 0.5,
+        "scale": 1
+      }
+    ],
+    "v2": [
+      {
+        "t": 0,
+        "x": 0.3,
+        "y": 0.6,
+        "scale": 1
+      },
+      {
+        "t": 18,
+        "x": 0.3,
+        "y": 0.6,
+        "scale": 1
+      }
+    ]
+  },
+  "channels": {
+    "v1": {
+      "x": [
+        {
+          "t": 0,
+          "v": 0.5
+        },
+        {
+          "t": 18,
+          "v": 0.5
+        }
+      ],
+      "y": [
+        {
+          "t": 0,
+          "v": 0.5
+        },
+        {
+          "t": 18,
+          "v": 0.5
+        }
+      ],
+      "scale": [
+        {
+          "t": 0,
+          "v": 1
+        },
+        {
+          "t": 18,
+          "v": 1
+        }
+      ],
+      "rot": [],
+      "alpha": []
+    },
+    "v2": {
+      "x": [
+        {
+          "t": 0,
+          "v": 0.3
+        },
+        {
+          "t": 18,
+          "v": 0.3
+        }
+      ],
+      "y": [
+        {
+          "t": 0,
+          "v": 0.6
+        },
+        {
+          "t": 18,
+          "v": 0.6
+        }
+      ],
+      "scale": [
+        {
+          "t": 0,
+          "v": 1
+        },
+        {
+          "t": 18,
+          "v": 1
+        }
+      ],
+      "rot": [],
+      "alpha": []
+    }
+  },
+  "takes": [
+    {
+      "id": "take-1",
+      "label": "Star crosses 1",
+      "track": "v1",
+      "t0": 6,
+      "t1": 12,
+      "enabled": true,
+      "channels": {
+        "x": [
+          {
+            "t": 6,
+            "v": 0.15
+          },
+          {
+            "t": 12,
+            "v": 0.85
+          }
+        ],
+        "y": [
+          {
+            "t": 6,
+            "v": 0.5
+          },
+          {
+            "t": 7.5,
+            "v": 0.3727
+          },
+          {
+            "t": 8.5,
+            "v": 0.3261
+          },
+          {
+            "t": 9,
+            "v": 0.32
+          },
+          {
+            "t": 9.5,
+            "v": 0.3261
+          },
+          {
+            "t": 10.5,
+            "v": 0.3727
+          },
+          {
+            "t": 12,
+            "v": 0.5
+          }
+        ]
+      },
+      "sound": {
+        "param": "pitch",
+        "from": "x",
+        "amount": 0.5
+      }
+    }
+  ],
+  "notes": [
+    {
+      "t": 6.2,
+      "hz": 220,
+      "vel": 0.8,
+      "bright": 0.5,
+      "src": "keys",
+      "dur": 0.6
+    },
+    {
+      "t": 7.4,
+      "hz": 261.63,
+      "vel": 0.8,
+      "bright": 0.5,
+      "src": "keys",
+      "dur": 0.6
+    },
+    {
+      "t": 8.6,
+      "hz": 329.63,
+      "vel": 0.8,
+      "bright": 0.5,
+      "src": "keys",
+      "dur": 0.6
+    },
+    {
+      "t": 9.8,
+      "hz": 261.63,
+      "vel": 0.8,
+      "bright": 0.5,
+      "src": "keys",
+      "dur": 0.6
+    },
+    {
+      "t": 11,
+      "hz": 220,
+      "vel": 0.8,
+      "bright": 0.5,
+      "src": "keys",
+      "dur": 0.6
+    }
+  ],
+  "overlayStrokes": [],
+  "stepPattern": {
+    "kick": [
+      0,
+      8
+    ],
+    "rim": [],
+    "hat": []
+  },
+  "trackMutes": {
+    "a1": false,
+    "a2": true
+  },
+  "theatre": {
+    "version": 1,
+    "layers": [
+      {
+        "id": "layer-1",
+        "name": "Room",
+        "hidden": false,
+        "locked": false
+      }
+    ],
+    "actors": [
+      {
+        "id": "actor-1",
+        "name": "Paper star",
+        "kind": "drawing",
+        "defId": null,
+        "layerId": "layer-1",
+        "t0": 0,
+        "dur": 18,
+        "x": 0.001,
+        "y": 0.001,
+        "scale": 0.267,
+        "rot": 0,
+        "opacity": 1,
+        "loop": null,
+        "ref": {
+          "type": "drawing",
+          "id": "strokes",
+          "strokes": [
+            [
+              {
+                "x": 0.5,
+                "y": 0.4
+              },
+              {
+                "x": 0.5265,
+                "y": 0.4636
+              },
+              {
+                "x": 0.5951,
+                "y": 0.4691
+              },
+              {
+                "x": 0.5428,
+                "y": 0.5139
+              },
+              {
+                "x": 0.5588,
+                "y": 0.5809
+              },
+              {
+                "x": 0.5,
+                "y": 0.545
+              },
+              {
+                "x": 0.4412,
+                "y": 0.5809
+              },
+              {
+                "x": 0.4572,
+                "y": 0.5139
+              },
+              {
+                "x": 0.4049,
+                "y": 0.4691
+              },
+              {
+                "x": 0.4735,
+                "y": 0.4636
+              },
+              {
+                "x": 0.5,
+                "y": 0.4
+              }
+            ]
+          ]
+        }
+      }
+    ],
+    "defs": []
+  }
+}

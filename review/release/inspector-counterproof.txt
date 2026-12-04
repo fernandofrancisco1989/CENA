@@ -1,0 +1,22 @@
+base valid: true, base clean: true
+DETECTED reversed-take
+DETECTED invalid-ease
+DETECTED bad-seam-touch
+DETECTED bad-seam-duration
+DETECTED note-with-bad-hz
+DETECTED overlapping-takes
+DETECTED take-outside-composition
+DETECTED note-past-total
+DETECTED seam-past-total
+DETECTED seam-windows-overlap
+DETECTED shot-start-gap
+DETECTED duplicate-take-id
+DETECTED unsorted-notes
+DETECTED theatre-dangling-def
+DETECTED theatre-actor-outside-composition
+DETECTED theatre-unreferenced-def
+DETECTED theatre-bad-sound-wave
+DETECTED theatre-bad-sound-version
+DETECTED theatre-sound-silent
+DETECTED empty-take
+all counterproofs detected

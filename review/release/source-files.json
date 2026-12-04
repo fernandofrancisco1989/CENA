@@ -1,0 +1,358 @@
+{
+  "sourceRevision": "21ac849dc37a6b86d98ecbac0efc577f5ea56fb3",
+  "scope": "Recovered source files only; newly authored public documentation and this receipt are separate.",
+  "files": [
+    {
+      "path": ".kiro/specs/cena/ADDENDUM.md",
+      "sourceBlob": "6de2ccbf3cbe9d329122b1762ecafe29413da626",
+      "actualBlob": "3d718bd87fc55d3b9c81c9f30dfef9b124f1a392",
+      "sha256": "f045eb747ff66e0db128e5146acddbb890728bc2c404fbbe133b06c5740e3107",
+      "bytes": 1327,
+      "editorialAdaptation": true
+    },
+    {
+      "path": ".kiro/specs/cena/design.md",
+      "sourceBlob": "d884344ec0bd145696b12419f68d772fd2afe25f",
+      "actualBlob": "d884344ec0bd145696b12419f68d772fd2afe25f",
+      "sha256": "60d806674ab6641a0c6082b1e3eea2fd299694b8cbc0a17f3b60c6b3b7f5b7e9",
+      "bytes": 9758,
+      "editorialAdaptation": false
+    },
+    {
+      "path": ".kiro/specs/cena/requirements.md",
+      "sourceBlob": "2681e5869962c61ab4e96f24fe176fa156274620",
+      "actualBlob": "2681e5869962c61ab4e96f24fe176fa156274620",
+      "sha256": "15e07320015449ca47676324f03520472b28bfa6c3f2ce23f3cff5a5f680b548",
+      "bytes": 23520,
+      "editorialAdaptation": false
+    },
+    {
+      "path": ".kiro/specs/cena/tasks.md",
+      "sourceBlob": "73c754c5b9aa4290c84c5edf27c663b8b7ca5f0e",
+      "actualBlob": "73c754c5b9aa4290c84c5edf27c663b8b7ca5f0e",
+      "sha256": "2e03d5cd25312011027c40a8a3bc6a4f83ff9c8e816074bf943909a320b27b29",
+      "bytes": 6644,
+      "editorialAdaptation": false
+    },
+    {
+      "path": ".kiro/steering/cena-rules.md",
+      "sourceBlob": "c55ef9f95d4b9413ed398fca24c435c1c618b066",
+      "actualBlob": "8cebc0b6f19f40059a4c450fec919165e2b2d6e9",
+      "sha256": "26ad92cc19edddf5825df8cc6a9a6c9be6b040dc1fd95ad6af75fe40900eb700",
+      "bytes": 2407,
+      "editorialAdaptation": true
+    },
+    {
+      "path": ".kiro/steering/cena-workflow.md",
+      "sourceBlob": "c43aef5bdd2c3bab42c515087134545a46cc5ad4",
+      "actualBlob": "6dc5b69416df8618c05f512f0b84566e0b9981c9",
+      "sha256": "f03d7d1256ce394031400ccd917a5771df40559777374e380f2d910df378c283",
+      "bytes": 1186,
+      "editorialAdaptation": true
+    },
+    {
+      "path": "between.html",
+      "sourceBlob": "621b179f22d411f7fac800fd9987fb78a48b1839",
+      "actualBlob": "621b179f22d411f7fac800fd9987fb78a48b1839",
+      "sha256": "437345273cb736a265abc5e0ed92e7dd3646b790ed7e57f5a3aa9e0fa85d817d",
+      "bytes": 35966,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "index.html",
+      "sourceBlob": "2b25d8ea2011a5fe4489d84bdf8b34baca509714",
+      "actualBlob": "2b25d8ea2011a5fe4489d84bdf8b34baca509714",
+      "sha256": "db244e49fbdb050ed9412635c3ef9ae6cbbbe2ce6dcaf88316c3984ec70e89d0",
+      "bytes": 858765,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.atelier.cjs",
+      "sourceBlob": "3b42fe55a1c0c5cb0bb3aadb5405e71bc16afa49",
+      "actualBlob": "3b42fe55a1c0c5cb0bb3aadb5405e71bc16afa49",
+      "sha256": "6e8b39ef09c98425fb41a6da3f7b414818d3f2cdfdcfd52e1be15fd8fb3ecfb8",
+      "bytes": 34122,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.becoming.cjs",
+      "sourceBlob": "6ef7fedd54221a4c1a9a21c769657a599944766b",
+      "actualBlob": "6ef7fedd54221a4c1a9a21c769657a599944766b",
+      "sha256": "87318cdce323ca2e861dc853f5996ff623d30d193fa92118e5afcce1274812ec",
+      "bytes": 6618,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.between.cjs",
+      "sourceBlob": "141aef2d2158493f0b7e7b99560d96eedee44e13",
+      "actualBlob": "141aef2d2158493f0b7e7b99560d96eedee44e13",
+      "sha256": "0954907030cbfe056052566e34b81ab328b46e5cb654985e40ab2582e6e1b91d",
+      "bytes": 15016,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.centrifuge.cjs",
+      "sourceBlob": "d759cfb6a09139a8f23a6cd067e3af6705332a8a",
+      "actualBlob": "d759cfb6a09139a8f23a6cd067e3af6705332a8a",
+      "sha256": "2760b290034eddfd9f29d406f39e56efb941e8b891783bfc4fa4110e7d5c9746",
+      "bytes": 34283,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.cjs",
+      "sourceBlob": "17bd590f7768a192de376f2b5a3c6b09cd25adf2",
+      "actualBlob": "17bd590f7768a192de376f2b5a3c6b09cd25adf2",
+      "sha256": "b3ecf904181f8fb2179bc608162bfc9a38f3501c1ef395c69c8080415ab7fc6d",
+      "bytes": 126794,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.clips.cjs",
+      "sourceBlob": "0eee857a9dbda2c677a606aa02d6ebc5c3de98fb",
+      "actualBlob": "0eee857a9dbda2c677a606aa02d6ebc5c3de98fb",
+      "sha256": "aa425b0bc58cbcfb88850b6a979a3102afb828596d594333e93679819b3e4d47",
+      "bytes": 7441,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.confluence.cjs",
+      "sourceBlob": "3a5446a2ce7939fdae25b608a121ffb5af4fe0ef",
+      "actualBlob": "f45ffb9c5cf9ecf0a2c0b726e0972061fec023a1",
+      "sha256": "9e3fc39d5f43958e5aded47121ea49ce57b6ab7093c76f7e8bd8a974a5657feb",
+      "bytes": 30611,
+      "editorialAdaptation": true
+    },
+    {
+      "path": "test.counterproof.cjs",
+      "sourceBlob": "5e80c2393d1c487bf451ce9b7a3bd9ded7c8d206",
+      "actualBlob": "5e80c2393d1c487bf451ce9b7a3bd9ded7c8d206",
+      "sha256": "56bbb61016bf02b48b9535a3d08f1c4cd59031dd1273b200987585a57b61a2cf",
+      "bytes": 9591,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.creative.cjs",
+      "sourceBlob": "21baab710f16f09ea3a6fe616225aeee37999aeb",
+      "actualBlob": "21baab710f16f09ea3a6fe616225aeee37999aeb",
+      "sha256": "11c62d509fba18dd213954ea4d85a02bd844ae5fd02b9b6367eeeac400774ac7",
+      "bytes": 43826,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.firstgesture.cjs",
+      "sourceBlob": "d69408972281aef1398d0d9832414fd8235cee27",
+      "actualBlob": "d69408972281aef1398d0d9832414fd8235cee27",
+      "sha256": "4d9649a9dc90ffdd3efdb805c1051d88c71f724020a940d6592157ecea729645",
+      "bytes": 14649,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.inspector.cjs",
+      "sourceBlob": "63dc48a5eb4e130787a7b23d80837e2f21442147",
+      "actualBlob": "63dc48a5eb4e130787a7b23d80837e2f21442147",
+      "sha256": "29492d94b844da9b763ccf73e3c03901c1164d1bbbaca7fcb1d23ecf769a1176",
+      "bytes": 10550,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.portability.cjs",
+      "sourceBlob": "7b43c34f1d61325ae18d1ab6b89732b1bdb873ca",
+      "actualBlob": "7b43c34f1d61325ae18d1ab6b89732b1bdb873ca",
+      "sha256": "6bbcd696033ba506b9640261897bd2303e7b58034d135aa510475b7ef5a8bb9c",
+      "bytes": 2665,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.properties.cjs",
+      "sourceBlob": "c5ff6e2503d44df9d903277435d2ab1dba3bb471",
+      "actualBlob": "c5ff6e2503d44df9d903277435d2ab1dba3bb471",
+      "sha256": "47d655cf31f5996c18b7e5eb1bab02f9a10cca2d84abeab0a81ff3809ab2e689",
+      "bytes": 21512,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.seam.cjs",
+      "sourceBlob": "6e7eb02afe1ae328008ad78aa06e0a863e5034f9",
+      "actualBlob": "6e7eb02afe1ae328008ad78aa06e0a863e5034f9",
+      "sha256": "c9712c72cb2eabafda9ebfb686dc3c8fdb677ed826b5d3055fc9a132820507a2",
+      "bytes": 37419,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.seed-payload.cjs",
+      "sourceBlob": "fe69f9d62f180982dc02d45beec7205227a68af2",
+      "actualBlob": "fe69f9d62f180982dc02d45beec7205227a68af2",
+      "sha256": "ca55e3c343c258616f3f19a2f1eac339f7f4eaad87baac42e559956c812682fb",
+      "bytes": 5967,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.sound.cjs",
+      "sourceBlob": "e197d0990a6f21cc38ddc85dd550fed96c02b77e",
+      "actualBlob": "e197d0990a6f21cc38ddc85dd550fed96c02b77e",
+      "sha256": "dd20c1fa38f5d4c76daed6bc6553ea8a81818e6a2fb29a0cbc268f107cbaf27a",
+      "bytes": 24493,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.sound2.cjs",
+      "sourceBlob": "be60110d21cd02d2e05cb603689d31af18d325fd",
+      "actualBlob": "be60110d21cd02d2e05cb603689d31af18d325fd",
+      "sha256": "794931c56adc1e7be8574275542f75679eb99e7787c06dba0754fc0cfe5f0ce0",
+      "bytes": 9146,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.theatre.cjs",
+      "sourceBlob": "8071ee574a42f75086783443244e694c5c8e63e7",
+      "actualBlob": "8071ee574a42f75086783443244e694c5c8e63e7",
+      "sha256": "dff66358d9978f41c568b29eea9378368cb81efbe03e11919c5dce1bccfb397f",
+      "bytes": 39026,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.toolbar.cjs",
+      "sourceBlob": "c5c019d599f5452ae27d80b5849a49e62712da4b",
+      "actualBlob": "c5c019d599f5452ae27d80b5849a49e62712da4b",
+      "sha256": "a92b0bf7042402fbdc644ce2999a84c2ee3effacf8363e23fb074ce9ed5d3ab4",
+      "bytes": 17985,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.touch.cjs",
+      "sourceBlob": "29d66be205f1d791f4f082785dd81716094a594a",
+      "actualBlob": "29d66be205f1d791f4f082785dd81716094a594a",
+      "sha256": "c8209cecfbb97bdc5ae6bf9fc7147c8cc04f1b4a38efa50218e5cb1810f2a256",
+      "bytes": 30363,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.trust-seed.cjs",
+      "sourceBlob": "46e26dd5b3fc68e86f02d96e9ddb89e6014b0456",
+      "actualBlob": "46e26dd5b3fc68e86f02d96e9ddb89e6014b0456",
+      "sha256": "8ae7a7b71382728a96a352f57f0c2a0a3146107f7b00759ca5fda299895b02d9",
+      "bytes": 57238,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.trust.cjs",
+      "sourceBlob": "218022e1b21a4a6834afcd8a19cdfd559ee3be00",
+      "actualBlob": "218022e1b21a4a6834afcd8a19cdfd559ee3be00",
+      "sha256": "fcb38b96e64953f63e743d2de3687f1cadf8120694be78a3d6642b3b0ecdd6c2",
+      "bytes": 34887,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.video-derivative.cjs",
+      "sourceBlob": "f3b6581777d069effdc44012d4e7efc7f9951ea5",
+      "actualBlob": "f3b6581777d069effdc44012d4e7efc7f9951ea5",
+      "sha256": "44f3e3be4287848cf9b4ce9fd31497aed8699e3bbf1e8f781d6d08da8a0f919a",
+      "bytes": 10981,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "test.workspaces.cjs",
+      "sourceBlob": "1df64183c158e5ab936a3275537d6c9a1b06ad3b",
+      "actualBlob": "1df64183c158e5ab936a3275537d6c9a1b06ad3b",
+      "sha256": "203811cdc9288d4ccd23e86420bcb39b5a75488aeaf540688e7f0adc2c43713b",
+      "bytes": 70629,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/between.template.html",
+      "sourceBlob": "31b72c7496d1daa7966ac68fb69fc8ee0ebc90f6",
+      "actualBlob": "31b72c7496d1daa7966ac68fb69fc8ee0ebc90f6",
+      "sha256": "eb09c9f975140374b325bf2133e2c22ad198ee7ec3d0700bd13ee2d264f04b2f",
+      "bytes": 16515,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/build_between.cjs",
+      "sourceBlob": "cb1bb488e8e49505128773aaee2e7b0ee9fa089b",
+      "actualBlob": "cb1bb488e8e49505128773aaee2e7b0ee9fa089b",
+      "sha256": "2cfd9ef7f4a187b583d9f8966e60011beab234a07a5d4860016bfe910ac8a0f8",
+      "bytes": 3454,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/build_composition.cjs",
+      "sourceBlob": "53daeb44a57e43bee90e6943b212a4b5ead3f2ae",
+      "actualBlob": "53daeb44a57e43bee90e6943b212a4b5ead3f2ae",
+      "sha256": "636409cde71a1205ae6e2f48a6dbe0b525921f0c0d77ba6658dff35b3e903313",
+      "bytes": 11404,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/build_room_three_times.cjs",
+      "sourceBlob": "f27426911d68536b2664e7777348ed598d69aeaa",
+      "actualBlob": "f27426911d68536b2664e7777348ed598d69aeaa",
+      "sha256": "f8c224909ee6f9959f24783994bae39509b491e8dd761665365155e4b33a2ea8",
+      "bytes": 3667,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/dog-who-conducted-the-moon.player.html",
+      "sourceBlob": "b14e44df38661301803efbf52e2e534d10fe3e01",
+      "actualBlob": "b14e44df38661301803efbf52e2e534d10fe3e01",
+      "sha256": "a2805a79d563c1c69c54a2b2f67d42278a9b58168192d756c89b8d5d98fc8ceb",
+      "bytes": 56148,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/dog-who-conducted-the-moon.stage.json",
+      "sourceBlob": "0d35e3f606a85a1187c0901eb87b47e6c1b09d42",
+      "actualBlob": "0d35e3f606a85a1187c0901eb87b47e6c1b09d42",
+      "sha256": "9d51bad708081ab444b9a48005bed66f0e3d41fdd2dfb9ea8104e401a5f96d10",
+      "bytes": 103967,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/room-three-times.json",
+      "sourceBlob": "c0a6df5953e0e5fe9cd16f38143442d120c75ff0",
+      "actualBlob": "c0a6df5953e0e5fe9cd16f38143442d120c75ff0",
+      "sha256": "cfa210751c12d1008020a952abe2f29cc7efa836ade7d5a8400344f664ddca2e",
+      "bytes": 5453,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "examples/textio.cjs",
+      "sourceBlob": "9d59eabe17d6f1bd3d341ebc29573a0adc042a9c",
+      "actualBlob": "9d59eabe17d6f1bd3d341ebc29573a0adc042a9c",
+      "sha256": "f161dfd3fb19aa718b86874b0fb23376217f0b58268fc36b4c4c10d33ea2c869",
+      "bytes": 499,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "tools/stage-inspector-mcp.cjs",
+      "sourceBlob": "21e00fadd892d883137e6592eadba43ead6b7be2",
+      "actualBlob": "21e00fadd892d883137e6592eadba43ead6b7be2",
+      "sha256": "f26b134d3c1747244819e8c2086815accdd74c42c296a87b6b0d74c8e1223bce",
+      "bytes": 4015,
+      "editorialAdaptation": false
+    },
+    {
+      "path": "tools/stage-inspector.cjs",
+      "sourceBlob": "82427df0fa83a568138901605140fe033e13573e",
+      "actualBlob": "82427df0fa83a568138901605140fe033e13573e",
+      "sha256": "eb88cefdfc06e23a6365141cf619e95503835968359f16a532908f002c7cee45",
+      "bytes": 20109,
+      "editorialAdaptation": false
+    },
+    {
+      "path": ".gitattributes",
+      "sourceBlob": "149ab6c3a5e0ffed7f03d7e254404e418fc2d4aa",
+      "actualBlob": "149ab6c3a5e0ffed7f03d7e254404e418fc2d4aa",
+      "sha256": "b3daff717d499932350000652237a72e6b3a80e726f1e7a1f17b8a7ac908b1ff",
+      "bytes": 73,
+      "editorialAdaptation": false
+    },
+    {
+      "path": ".gitignore",
+      "sourceBlob": "e8034cc5f5009e92bb180d71e43f0cc65038bac2",
+      "actualBlob": "e8034cc5f5009e92bb180d71e43f0cc65038bac2",
+      "sha256": "ead15fac4097f903c94279951097b374ef68bdbfe8fa68a8761f5f99590986ca",
+      "bytes": 28,
+      "editorialAdaptation": false
+    }
+  ]
+}
